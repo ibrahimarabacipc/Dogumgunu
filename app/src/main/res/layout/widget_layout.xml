@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="12dp"
+    android:background="#E61E1E2E">
+
+    <TextView
+        android:id="@+id/tv_hafta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="13 hafta 2 gün"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_detay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="93. gün • Doğuma 187 gün"
+        android:textColor="#CDD6F4"
+        android:textSize="12sp" />
+</LinearLayout>
